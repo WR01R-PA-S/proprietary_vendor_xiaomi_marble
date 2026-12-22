@@ -903,7 +903,6 @@ PRODUCT_PACKAGES += \
     libcamxtintlessalgo \
     libceres \
     libchilog \
-    libclient2slpi.notifier \
     libcolortempmode \
     libcom.qti.chinodeutils \
     libcom.xiaomi.debug \
@@ -999,11 +998,6 @@ PRODUCT_PACKAGES += \
     libremosaiclib \
     libresampler \
     librmsclib1 \
-    libsdedrm_xiaomi \
-    libsdm-disp-vndapis_xiaomi \
-    libsdmcore_xiaomi \
-    libsdmextension_xiaomi \
-    libsdmutils_xiaomi \
     libsdr2hdr \
     libsfeShiftExtrapolation \
     libsndcardparser \
@@ -1048,7 +1042,6 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.bgservice@1.0 \
     vendor.xiaomi.hardware.campostproc@1.0-service-impl \
     vendor.xiaomi.hardware.campostproc@1.0_vendor \
-    vendor.xiaomi.hardware.displayfeature@1.0_vendor \
     vendor.xiaomi.hardware.quickcamera@1.0 \
     bm2n00 \
     bm2n01 \
@@ -1144,7 +1137,6 @@ PRODUCT_PACKAGES += \
     mfp-daemon \
     vendor.qti.camera.provider@2.7-service_64 \
     vendor.qti.hardware.AGMIPC@1.0-service \
-    vendor.qti.hardware.display.composer-service \
     vendor.xiaomi.hardware.displayfeature@1.0-service \
     vendor.xiaomi.hardware.quickcamera@1.0-service \
     vendor.xiaomi.sensor.citsensorservice@2.0-service \
