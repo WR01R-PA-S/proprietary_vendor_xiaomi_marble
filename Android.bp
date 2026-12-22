@@ -2578,23 +2578,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "com.fingerprints.extension@3.0",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/com.fingerprints.extension@3.0.so"],
-			shared_libs: ["libhidlbase", "liblog", "libutils", "libcutils", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "com.qti.chiusecaseselector",
 	owner: "xiaomi",
 	strip: {
@@ -3451,14 +3434,14 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "fingerprint.fpc",
+	name: "fingerprint.fpc.default",
 	owner: "xiaomi",
 	strip: {
 		none: true,
 	},
 	target: {
 		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/hw/fingerprint.fpc.so"],
+			srcs: ["proprietary/vendor/lib64/hw/fingerprint.fpc.default.so"],
 			shared_libs: ["liblog", "libutils", "libhidlbase", "libhidltransport", "libhwbinder", "libcutils", "libQSEEComAPI", "libion", "libdmabufheap", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
@@ -3469,14 +3452,14 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "fingerprint.goodix",
+	name: "fingerprint.goodix.default",
 	owner: "xiaomi",
 	strip: {
 		none: true,
 	},
 	target: {
 		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/hw/fingerprint.goodix.so"],
+			srcs: ["proprietary/vendor/lib64/hw/fingerprint.goodix.default.so"],
 			shared_libs: ["libgf_hal", "liblog", "libbinder", "libhardware", "libutils", "libgoodixhwfingerprint", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
@@ -8059,15 +8042,6 @@ cc_prebuilt_library_shared {
 }
 
 prebuilt_etc_xml {
-	name: "AHBF@2.1-service.xml",
-	owner: "xiaomi",
-	src: "proprietary/vendor/etc/vintf/manifest/AHBF@2.1-service.xml",
-	filename_from_src: true,
-	sub_dir: "vintf/manifest",
-	soc_specific: true,
-}
-
-prebuilt_etc_xml {
 	name: "vendor.xiaomi.hardware.displayfeature@1.0-service.xml",
 	owner: "xiaomi",
 	src: "proprietary/vendor/etc/vintf/manifest/vendor.xiaomi.hardware.displayfeature@1.0-service.xml",
@@ -8116,24 +8090,6 @@ cc_prebuilt_binary {
 		none: true,
 	},
 	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_binary {
-	name: "mfp-daemon",
-	owner: "xiaomi",
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/bin/hw/mfp-daemon"],
-			shared_libs: ["libcutils", "liblog", "libhidlbase", "libhardware", "libutils", "android.hardware.biometrics.fingerprint@2.1", "vendor.xiaomi.hardware.fingerprintextension@1.0", "libvndksupport", "libbinder", "com.fingerprints.extension@3.0", "vendor.xiaomi.hardware.fx.tunnel@1.0", "vendor.xiaomi.hw.touchfeature@1.0", "libstagefright_foundation-v33", "android.frameworks.sensorservice@1.0", "libmisight", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	strip: {
-		none: true,
-	},
-	prefer: true,
-	relative_install_path: "hw",
 	soc_specific: true,
 }
 

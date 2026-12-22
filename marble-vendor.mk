@@ -420,7 +420,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/marble/proprietary/vendor/etc/display/qdcm_calib_data_xiaomi_36_0d_0b_video_mode_dsc_dsi_panel.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/qdcm_calib_data_xiaomi_36_0d_0b_video_mode_dsc_dsi_panel.json \
     vendor/xiaomi/marble/proprietary/vendor/etc/dolby_vision.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/dolby_vision.cfg \
     vendor/xiaomi/marble/proprietary/vendor/etc/init/hw/init.batterysecret.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.batterysecret.rc \
-    vendor/xiaomi/marble/proprietary/vendor/etc/init/init.mfp-daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.mfp-daemon.rc \
     vendor/xiaomi/marble/proprietary/vendor/etc/init/vendor.qti.camera.provider@2.7-service_64.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.camera.provider@2.7-service_64.rc \
     vendor/xiaomi/marble/proprietary/vendor/etc/init/vendor.qti.hardware.AGMIPC@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.AGMIPC@1.0-service.rc \
     vendor/xiaomi/marble/proprietary/vendor/etc/init/vendor.xiaomi.hardware.displayfeature@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.xiaomi.hardware.displayfeature@1.0-service.rc \
@@ -768,7 +767,6 @@ PRODUCT_PACKAGES += \
     camx.provider@2.5-legacy \
     camx.provider@2.6-legacy \
     camx.provider@2.7-legacy \
-    com.fingerprints.extension@3.0 \
     com.qti.chiusecaseselector \
     com.qti.feature2.anchorsync \
     com.qti.feature2.demux \
@@ -819,8 +817,8 @@ PRODUCT_PACKAGES += \
     camera.xiaomi \
     com.qti.chi.override \
     displayfeature.default \
-    fingerprint.fpc \
-    fingerprint.goodix \
+    fingerprint.fpc.default \
+    fingerprint.goodix.default \
     gyro_fusion_interface \
     sound_trigger.primary.taro \
     vendor.xiaomi.hardware.displayfeature@1.0-impl \
@@ -1129,12 +1127,10 @@ PRODUCT_PACKAGES += \
     misound_res_spk \
     misound_res_spk4ch \
     libhdrmode \
-    AHBF@2.1-service.xml \
     vendor.xiaomi.hardware.displayfeature@1.0-service.xml \
     vendor.xiaomi.hardware.quickcamera@1.0-service.xml \
     batterysecret \
     displayfeature \
-    mfp-daemon \
     vendor.qti.camera.provider@2.7-service_64 \
     vendor.qti.hardware.AGMIPC@1.0-service \
     vendor.xiaomi.hardware.displayfeature@1.0-service \
