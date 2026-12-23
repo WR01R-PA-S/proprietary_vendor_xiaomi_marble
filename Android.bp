@@ -15,7 +15,6 @@ soong_namespace {
         "vendor/qcom/common/vendor/media/5.10",
         "vendor/qcom/common/vendor/perf",
         "vendor/qcom/common/vendor/wlan",
-        "vendor/xiaomi/sm8450-common",
 	],
 }
 
